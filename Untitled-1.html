@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>M+ — Plateforme de télémédecine</title>
+  <meta name="description" content="M+ - Plateforme de télémédecine moderne permettant la réservation de rendez-vous, la recherche de médecins et les téléconsultations." />
+  <style>
+    /* Reset minimal */
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      line-height:1.45;
+      color:#0f1724;
+      background:linear-gradient(180deg,#f7fbff 0%, #ffffff 100%);
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,#06b6d4,#16a34a);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;
+    }
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{font-weight:600;padding:8px;border-radius:6px}
+    nav a:hover{background:rgba(6,182,212,0.06)}
+    .cta{background:#06b6d4;color:#022; padding:10px 14px;border-radius:8px;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:40px 0}
+    .hero h1{font-size:34px;color:#05263a;margin-bottom:10px}
+    .hero p{color:#334155;margin-bottom:18px}
+    .features-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+    .feature{
+      background:#f8fafc;border-radius:10px;padding:12px;border:1px solid #eef2f7;
+    }
+
+    /* Card */
+    .card{background:white;padding:18px;border-radius:12px;border:1px solid #eef2f7;}
+
+    /* Steps */
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+    .step{background:#fff;padding:16px;border-radius:10px;border:1px solid #eef2f7;text-align:center}
+    .step .num{
+      width:42px;height:42px;border-radius:50%;display:inline-grid;place-items:center;
+      background:linear-gradient(135deg,#06b6d4,#16a34a);color:#fff;font-weight:700;margin-bottom:8px
+    }
+
+    /* Team */
+    .team{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+    .member{background:#fff;padding:14px;border-radius:10px;border:1px solid #eef2f7;text-align:center}
+    .member .name{font-weight:700;margin-top:10px}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8;background:#fbfeff}
+    button.primary{
+      background:linear-gradient(90deg,#06b6d4,#16a34a);
+      color:#022;padding:10px 14px;border-radius:8px;border:none;font-weight:700;cursor:pointer
+    }
+
+    footer{margin-top:36px;padding:18px 0;border-top:1px solid #eef2f7;color:#64748b;font-size:14px;text-align:center}
+
+    .small{font-size:14px;color:#475569}
+
+    /* Responsive */
+    @media(max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr}
+      .team{grid-template-columns:1fr 1fr}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="logo">M+</div>
+        <div>
+          <div style="font-weight:800;font-size:18px">M+</div>
+          <div class="small">Plateforme de télémédecine</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#features">Fonctionnalités</a>
+        <a href="#how">Comment ça marche</a>
+        <a href="#team">Équipe</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cta">S'inscrire</button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <h1>La télémédecine accessible pour tous</h1>
+        <p class="small">
+          M+ permet aux patients de réserver des consultations, trouver des médecins spécialisés
+          et effectuer des téléconsultations de manière simple et rapide.
+        </p>
+
+        <div class="features-grid" id="features">
+          <div class="feature"><strong>Recherche de médecins</strong><div class="small">Filtre par spécialité.</div></div>
+          <div class="feature"><strong>Prise de RDV</strong><div class="small">Calendrier simple et intuitif.</div></div>
+          <div class="feature"><strong>Téléconsultation</strong><div class="small">Vidéo sécurisée.</div></div>
+          <div class="feature"><strong>Ordonnances PDF</strong><div class="small">Téléchargement immédiat.</div></div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-bottom:10px;font-size:18px">Commencer maintenant</h3>
+        <p class="small">Inscrivez-vous pour votre première téléconsultation.</p>
+        <button class="primary" style="margin-top:12px;width:100%">Créer un compte</button>
+      </aside>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" style="margin-top:30px">
+      <h2>Comment ça marche</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div style="font-weight:700">Inscription</div>
+          <div class="small">Créer un compte patient ou médecin.</div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div style="font-weight:700">Réservation</div>
+          <div class="small">Choisir une date et un horaire.</div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div style="font-weight:700">Téléconsultation</div>
+          <div class="small">Accéder à la salle virtuelle.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" style="margin-top:30px">
+      <h2>Équipe projet</h2>
+      <div class="team">
+        <div class="member">
+          <div style="width:72px;height:72px;border-radius:12px;background:#06b6d4;display:grid;place-items:center;color:white;font-weight:700;margin:auto">PO</div>
+          <div class="name">Product Owner</div>
+        </div>
+        <div class="member">
+          <div style="width:72px;height:72px;border-radius:12px;background:#16a34a;display:grid;place-items:center;color:white;font-weight:700;margin:auto">SM</div>
+          <div class="name">Scrum Master</div>
+        </div>
+        <div class="member">
+          <div style="width:72px;height:72px;border-radius:12px;background:#06b6d4;display:grid;place-items:center;color:white;font-weight:700;margin:auto">DEV</div>
+          <div class="name">Développeur</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="margin-top:30px">
+      <h2>Contact</h2>
+
+      <div class="contact">
+        <div class="card">
+          <form>
+            <div class="form-row">
+              <label>Nom</label>
+              <input placeholder="Votre nom">
+            </div>
+            <div class="form-row">
+              <label>Email</label>
+              <input type="email" placeholder="email@exemple.com">
+            </div>
+            <div class="form-row">
+              <label>Message</label>
+              <textarea rows="4" placeholder="Votre message..."></textarea>
+            </div>
+            <button class="primary" type="submit">Envoyer</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Démonstration</h3>
+          <p class="small">Prototype scolaire — interactions simulées.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      © 2025 — M+ • Plateforme de télémédecine (Projet scolaire)
+    </footer>
+
+  </div>
+</body>
+</html>
